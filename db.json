@@ -1,0 +1,55 @@
+{
+  "admin": [
+    {
+      "id": "1",
+      "admin_id": "bose_admin",
+      "password": "bose@123"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "user_id": "david_nit",
+      "user_name": "David",
+      "password": "david1",
+      "email": "david@outlook.com"
+    },
+    {
+      "id": "bbc6",
+      "user_id": "pavan_user",
+      "user_name": "Pavan",
+      "password": "pavan@9",
+      "email": "pavan@hotmail.com"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "category_id": 1,
+      "category_name": "Java"
+    },
+    {
+      "id": "2",
+      "category_id": 2,
+      "category_name": "React"
+    },
+    {
+      "id": "3",
+      "category_id": 3,
+      "category_name": "AWS"
+    }
+  ],
+  "videos": [
+    {
+      "title": "React 19 FAQ's",
+      "description": "React JS Interview Tips",
+      "url": "https://www.youtube.com/embed/NJVQA10RPuA",
+      "likes": 300,
+      "views": 400,
+      "dislikes": 0,
+      "category_id": 2,
+      "comments": "Please upload more videos",
+      "id": "123e"
+    }
+  ]
+}
